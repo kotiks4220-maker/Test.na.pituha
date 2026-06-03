@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🐔 Тест на петуха 🐔</title>
+
+<link rel="icon" href="https://cdn-icons-png.flaticon.com/512/3069/3069172.png">
+
+<style>
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    padding:20px;
+    font-family:Arial,sans-serif;
+    background:linear-gradient(135deg,#ffb74d,#ff7043);
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 0 25px rgba(0,0,0,0.2);
+}
+
+.header{
+    text-align:center;
+}
+
+.header .roosters{
+    font-size:70px;
+}
+
+.header h1{
+    margin:10px 0;
+    color:#e65100;
+}
+
+.start-box{
+    background:#ffe082;
+    border:3px solid #ff9800;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+    font-size:22px;
+    font-weight:bold;
+    margin:20px 0;
+}
+
+.question{
+    background:#fff3e0;
+    border-left:6px solid #ff9800;
+    padding:15px;
+    margin:12px 0;
+    border-radius:12px;
+}
+
+.question b{
+    display:block;
+    margin-bottom:10px;
+}
+
+label{
+    display:block;
+    margin:5px 0;
+}
+
+button{
+    width:100%;
+    padding:18px;
+    border:none;
+    border-radius:12px;
+    background:#ff5722;
+    color:white;
+    font-size:22px;
+    font-weight:bold;
+    cursor:pointer;
+    margin-top:20px;
+}
+
+button:hover{
+    opacity:.9;
+}
+
+#result{
+    margin-top:25px;
+    text-align:center;
+}
+
+.result-box{
+    background:#fff3e0;
+    border:3px solid #ff9800;
+    border-radius:15px;
+    padding:20px;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.footer-roosters{
+    text-align:center;
+    font-size:60px;
+    margin-top:20px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="header">
+    <div class="roosters">🐔 🐓 🐔 🐓 🐔</div>
+    <h1>ТЕСТ НА ПЕТУХА</h1>
+    <p>Ответь на 20 вопрос��в и узнай результат!</p>
+</div>
+
+<div class="start-box">
+    🐔 Нажми кнопку «Пройти тест» после ответов на все вопросы! 🐔
+</div>
+
+<form>
+
+<div class="question">
+<b>1. Предашь ли ты Kartel Team ради выгоды?</b>
+<label><input type="radio" name="q1" value="0"> Да</label>
+<label><input type="radio" name="q1" value="1"> Нет</label>
+</div>
+
+<div class="question">
+<b>2. Кого выберешь?</b>
+<label><input type="radio" name="q2" value="0"> Девушку</label>
+<label><input type="radio" name="q2" value="1"> Друзей</label>
+<label><input type="radio" name="q2" value="0.5"> Зависит от ситуации</label>
+</div>
+
+<div class="question">
+<b>3. Выполнишь обещание другу?</b>
+<label><input type="radio" name="q3" value="1"> Да</label>
+<label><input type="radio" name="q3" value="0"> Нет</label>
+</div>
+
+<div class="question">
+<b>4. Поможешь другу в трудной ситуации?</b>
+<label><input type="radio" name="q4" value="1"> Да</label>
+<label><input type="radio" name="q4" value="0"> Нет</label>
+</div>
+
+<div class="question">
+<b>5. Расскажешь чужой секрет ради популярности?</b>
+<label><input type="radio" name="q5" value="0"> Да</label>
+<label><input type="radio" name="q5" value="1"> Нет</label>
+</div>
+
+<div class="question">
+<b>6. Готов признать свою ошибку?</b>
+<label><input type="radio" name="q6" value="1"> Да</label>
+<label><input type="radio" name="q6" value="0"> Нет</label>
+</div>
+
+<div class="question">
+<b>7. Станешь смеяться над другом ради компании?</b>
+<label><input type="radio" name="q7" value="0"> Да</label>
+<label><input type="radio" name="q7" value="1"> Нет</label>
+</div>
+
+<div class="question">
+<b>8. Бросишь команду после первого поражения?</b>
+<label><input type="radio" name="q8" value="0"> Да</label>
+<label><input type="radio" name="q8" value="1"> Нет</label>
+</div>
+
+<div class="question">
+<b>9. Вернёшь найденную вещь владельцу?</b>
+<label><input type="radio" name="q9" value="1"> Да</label>
+<label><input type="radio" name="q9" value="0"> Нет</label>
+</div>
+
+<div class="question">
+<b>10. Поддержишь друга, если все против него?</b>
+<label><input type="radio" name="q10" value="1"> Да</label>
+<label><input type="radio" name="q10" value="0"> Нет</label>
+</div>
+
+<div class="question">
+<b>11. Уважаешь мнение других людей?</b>
+<label><input type="radio" name="q11" value="1"> Да</label>
+<label><input type="radio" name="q11" value="0"> Нет</label>
+</div>
+
+<div class="question">
+<b>12. Часто врёшь ради своей выгоды?</b>
+<label><input type="radio" name="q12" value="0"> Да</label>
+<label><input type="radio" name="q12" value="1"> Нет</label>
+</div>
+
+<div class="question">
+<b>13. Поможешь незнакомому человеку, если можешь?</b>
+<label><input type="radio" name="q13" value="1"> Да</label>
+<label><input type="radio" name="q13" value="0"> Нет</label>
+</div>
+
+<div class="question">
+<b>14. Сплетничаешь о друзьях за их спиной?</b>
+<label><input type="radio" name="q14" value="0"> Да</label>
+<label><input type="radio" name="q14" value="1"> Нет</label>
+</div>
+
+<div class="question">
+<b>15. Считаешь верность важным качеством?</b>
+<label><input type="radio" name="q15" value="1"> Да</label>
+<label><input type="radio" name="q15" value="0"> Нет</label>
+</div>
+
+<div class="question">
+<b>16. Останешься с командой в трудные времена?</b>
+<label><input type="radio" name="q16" value="1"> Да</label>
+<label><input type="radio" name="q16" value="0"> Нет</label>
+</div>
+
+<div class="question">
+<b>17. Держишь своё слово?</b>
+<label><input type="radio" name="q17" value="1"> Да</label>
+<label><input type="radio" name="q17" value="0"> Нет</label>
+</div>
+
+<div class="question">
+<b>18. Считаешь себя надёжным человеком?</b>
+<label><input type="radio" name="q18" value="1"> Да</label>
+<label><input type="radio" name="q18" value="0"> Нет</label>
+</div>
+
+<div class="question">
+<b>19. Поставишь свои интересы выше всех остальных?</b>
+<label><input type="radio" name="q19" value="0"> Да</label>
+<label><input type="radio" name="q19" value="1"> Нет</label>
+</div>
+
+<div class="question">
+<b>20. Готов отвечать за свои поступки?</b>
+<label><input type="radio" name="q20" value="1"> Да</label>
+<label><input type="radio" name="q20" value="0"> Нет</label>
+</div>
+
+<button type="button" onclick="calculate()">
+🚀 ПРОЙТИ ТЕСТ 🚀
+</button>
+
+</form>
+
+<div id="result"></div>
+
+<div class="footer-roosters">
+🐔 🐓 🐔 🐓 🐔
+</div>
+
+</div>
+
+<script>
+function calculate() {
+
+    let score = 0;
+    let maxScore = 20;
+
+    for(let i = 1; i <= 20; i++) {
+        let answer = document.querySelector(`input[name="q${i}"]:checked`);
+        if(answer) {
+            score += parseFloat(answer.value);
+        }
+    }
+
+    let percent = Math.round((score / maxScore) * 100);
+
+    let resultText = "";
+
+    if(percent <= 40){
+        resultText = "🐔 ПЕТУХ 🐔";
+    }
+    else if(percent <= 60){
+        resultText = "😐 СРЕДНЯЧОК 😐";
+    }
+    else{
+        resultText = "😎 НЕ ПЕТУХ 😎";
+    }
+
+    document.getElementById("result").innerHTML = `
+        <div class="result-box">
+            ${resultText}
+            <br><br>
+            📊 Результат: ${percent}%
+        </div>
+    `;
+}
+</script>
+
+</body>
+</html>
